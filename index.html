@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Practice Portfolio</title>
+        <link rel="stylesheet" href="./style.css">
+        <script src="https://kit.fontawesome.com/4d1648bac3.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <h1 class="logo">AndersonCodes </h1>
+            <img class="menu" src="/assets/menu.png" alt="" srcset="">
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+            
+        </nav>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <header class="hero">
+            <div id="textBox">
+                <h1 id="hero-title">Welcome to My Practice Portfolio</h1>
+                <h2 id="typed"></h2>
+                <p id="hero-text">Get to know more about me by clicking the <b>Get Started </b> button below.</p>
+
+                <button id="startBtn">Get Started</button>
+            </div> 
+
+            <div class="hero-image">
+                <img src="./assets/CB Social Content __ Behance.jpg" alt="Hero Image">
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="main-sections">
+                <section id="about">
+                   <div >
+                        <h2>About Me</h2>
+                        <img src="./assets/CB Social Content __ Behance.jpg" alt="Hero Image">
+                        <p class="fallback">Click the button above to know more about me</p>
+                        <p id="about-text"></p>
+                   </div>
+                     
+                </section>
+
+                <section id="projects">
+                    <h2>Projects</h2>
+                    <p class="projectfallback">projects are not loaded yet</p>
+                    <ul id="project-list"></ul>
+                    <div id="project-container">    
+                        <div class="project-item">
+                            <div>
+                                <img src="/assets/beans.jpg" alt="beans">
+                            </div>
+                            <div id="info">
+                                <h2>Daph Cusine</h2>
+                                <p>This is a cusine website that displays diffrent types of foods and their benefits to the body</p>
+                                <a href="#">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div>
+                                <img src="/assets/rice.jpg" alt="rice">
+                            </div>
+                            <div id="info">
+                                <h2>Daph Cusine</h2>
+                                <p>This is a cusine website that displays diffrent types of foods and their benefits to the body</p>
+                                <a href="#">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div>
+                                <img src="/assets/rapture.jpeg" alt="rapture">
+                            </div>
+                            <div id="info">
+                                <h2>Daph Cusine</h2>
+                                <p>This is a cusine website that displays diffrent types of foods and their benefits to the body</p>
+                                <a href="#">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                
+            </div>
+
+            <div class="main-sections">
+                <section id="form-container">
+                    <form action="mailto:emekachinye09@gmail.com"method="post"enctype="text/plain"class="contact-form">
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Your name"
+                            required
+                        />
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Your email"
+                            required
+                        />
+
+                        <textarea
+                            name="message"
+                            placeholder="Your message"
+                            rows="4"
+                            required
+                        ></textarea>
+
+                        <button type="submit">Send</button>
+                    </form>
+
+                </section>
+            </div>
+            
+       
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; <span></span> AndersonCodes. All rights reserved.</p>
+        </footer>
+
+        <script src="script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    </body>
+</html>

@@ -1,0 +1,374 @@
+
+body {
+    margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #dedede;
+}
+
+/* *{
+    border: 1px solid red;
+} */
+
+/* NAVBAR STYLE */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: white;
+
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.navbar h1 {
+    color: #194876;
+}
+
+.navbar a:hover {
+    color: #194876
+}
+
+.menu {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: none;
+}
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #fff;
+  position: fixed;
+  top: 70px;
+  right: 0;
+  width: 100%;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: center;
+  padding: 1rem 0;
+  z-index: 90;
+}
+
+.mobile-menu a {
+  padding: 0.75rem;
+  color: #111;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.mobile-menu a:hover {
+  background: #f1f1f1;
+}
+
+/* HERO SECTION STYLE */
+
+.hero {
+    background: linear-gradient(90deg, #97c1f1, #194876);
+    padding: 70px 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 40px; */
+}
+
+.hero div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* padding: 0 20px; */
+}
+
+#textBox {
+    width: 100%;
+}
+
+.hero img {
+    border-radius: 100%;
+    width: 400px;
+    height: 400px;
+    display: none;
+}
+
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+ #startBtn {
+    background-color: white;
+    color: #194876;
+   border: none;
+   padding: 10px 20px;
+   border-radius: 10px;
+   cursor: pointer;
+ }
+  #typed {
+    display: none;
+    width: 50%;
+    justify-items: center;
+    text-align: center;
+  }
+
+
+ /* MAIN SECTION */
+
+ .main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+ }
+
+ .main div {
+    display: flex;
+    flex-direction:  row;
+    justify-content: space-between;
+    align-items: center ;
+    gap: 20px;
+ }
+ #about{
+    padding:0;
+ }
+ #about div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+ }
+
+ #about img{ 
+    display: none;
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+ }
+
+ /* #about-text{
+    padding: 30px;
+    line-height: 30px;
+ } */
+
+ .main section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+ }
+
+ .main-sections {
+    width: 100%;
+ }
+
+ /* #project-container {
+    display: none;
+    flex-wrap: wrap;
+    gap: 20px;
+ } */
+  #project-container{
+    display: none;
+  }
+
+ .project-item {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    box-shadow: #111 0px 4px 8px 0px;
+    border-radius: 10px;
+    padding: 20px 10px;
+ }
+ .project-item div{
+    display:flex;
+    justify-content: center;
+    width: 100%;
+ }
+
+ .project-item img{
+    width: 140px;
+    height: 120px;
+    border-radius: 100%;
+    padding: 0;
+    margin: 0;
+ }
+
+
+ #info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+ }
+ #info h2{
+    margin:0;
+    padding:0
+ }
+ #info p{
+    margin:0;
+    padding:0
+ }
+ #info a{
+    text-decoration: none;
+    background-color: #194876;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+ }
+ #form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    border: 10px;
+    background-color: white;
+    margin: 20px 0;
+ }
+
+ .contact-form {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.contact-form button {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  opacity: 0.9;
+}
+
+
+ .footer {
+    background-color: rgba(0, 0, 0, 0.877);
+    color: white;
+    padding: 20px;
+    text-align: center;
+ }
+
+@media (max-width: 768px) {
+    .navbar h1 {
+        font-size: 25px;
+    }
+    .menu {
+        display: block;
+
+    }
+    .nav-links {
+        display: none;
+    }
+    .hero {
+        flex-direction: column-reverse;
+    }
+    #textBox{
+        width: 100% !important;
+        margin: 0px;
+    }
+    .hero img {
+        width :200px;
+        height:200px;
+    }
+    #textBox{
+        text-align: center;
+        width: 100%;
+    }
+    .main{
+        padding: 20px 0;
+    }
+    .main div {
+        flex-direction: column;
+        width: 100%;
+        /* margin: 2px 10px; */
+    }
+    .main-sections {
+    width: 90% !important;
+     padding: 0;
+        margin: 0;
+        justify-content: center;
+    }
+    .main-sections section {
+    width: 100%;
+     padding: 0;
+        margin: 0;
+        justify-content: center;
+    }
+    #projects {
+        padding: 20px 0;
+        margin: 0;
+        justify-content: center;
+    }
+    .project-item {
+        width: 80% !important;
+        padding: 10;
+    }
+     #form-container{
+
+        padding: 20px 0;
+    }
+     .contact-form {
+        width: 90%;
+        
+    }
+    
+.open{
+    display: block;
+}
+.show{
+    display: flex;
+}
+}
+
